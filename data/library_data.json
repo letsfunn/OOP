@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "saved_at": "2026-12-07T07:01:04.517942",
+  "books": [
+    {
+      "type": "PrintedBook",
+      "entity_id": "B-01",
+      "title": "Мастер и Маргарита",
+      "author": "Михаил Булгаков",
+      "year": 1940,
+      "pages": 480,
+      "price": "3500.00",
+      "history": [
+        "Выдача LOAN-0001: экземпляр C-01 («Мастер и Маргарита») выдан читателю Алексей Смирнов до 2026-12-15",
+        "Возврат LOAN-0001: экземпляр C-01 («Мастер и Маргарита») возвращён читателем Алексей Смирнов. Просрочка: 3 дн., штраф: 300.00 тенге"
+      ],
+      "cover_type": "Твердый"
+    },
+    {
+      "type": "PrintedBook",
+      "entity_id": "B-02",
+      "title": "Преступление и наказание",
+      "author": "Фёдор Достоевский",
+      "year": 1866,
+      "pages": 670,
+      "price": "3100.00",
+      "history": [],
+      "cover_type": "Мягкий"
+    },
+    {
+      "type": "EBook",
+      "entity_id": "B-03",
+      "title": "1984",
+      "author": "Джордж Оруэлл",
+      "year": 1949,
+      "pages": 320,
+      "price": "2200.00",
+      "history": [
+        "Выдача LOAN-0002: экземпляр C-03 («1984») выдан читателю Мария Иванова до 2026-12-22"
+      ],
+      "file_format": "EPUB"
+    },
+    {
+      "type": "EBook",
+      "entity_id": "B-04",
+      "title": "451° по Фаренгейту",
+      "author": "Рэй Брэдбери",
+      "year": 1953,
+      "pages": 256,
+      "price": "2000.00",
+      "history": [],
+      "file_format": "PDF"
+    },
+    {
+      "type": "AudioBook",
+      "entity_id": "B-05",
+      "title": "Война и мир",
+      "author": "Лев Толстой",
+      "year": 1869,
+      "pages": 1225,
+      "price": "4800.00",
+      "history": [],
+      "duration_hours": 30.0
+    },
+    {
+      "type": "AudioBook",
+      "entity_id": "B-06",
+      "title": "Дюна",
+      "author": "Фрэнк Герберт",
+      "year": 1965,
+      "pages": 704,
+      "price": "4200.00",
+      "history": [],
+      "duration_hours": 21.5
+    }
+  ],
+  "copies": [
+    {
+      "type": "BookCopy",
+      "entity_id": "C-01",
+      "book_id": "B-01",
+      "inventory_number": "INV-1001",
+      "is_available": true,
+      "condition": "Хорошее",
+      "history": [
+        "Выдача LOAN-0001: экземпляр C-01 («Мастер и Маргарита») выдан читателю Алексей Смирнов до 2026-12-15",
+        "Возврат LOAN-0001: экземпляр C-01 («Мастер и Маргарита») возвращён читателем Алексей Смирнов. Просрочка: 3 дн., штраф: 300.00 тенге"
+      ]
+    },
+    {
+      "type": "BookCopy",
+      "entity_id": "C-02",
+      "book_id": "B-01",
+      "inventory_number": "INV-1002",
+      "is_available": true,
+      "condition": "Хорошее",
+      "history": []
+    },
+    {
+      "type": "BookCopy",
+      "entity_id": "C-03",
+      "book_id": "B-03",
+      "inventory_number": "INV-2001",
+      "is_available": false,
+      "condition": "Хорошее",
+      "history": [
+        "Выдача LOAN-0002: экземпляр C-03 («1984») выдан читателю Мария Иванова до 2026-12-22",
+        "Продление LOAN-0002: срок сдвинут с 2026-12-22 на 2026-12-29 (+7 дн.)"
+      ]
+    },
+    {
+      "type": "BookCopy",
+      "entity_id": "C-04",
+      "book_id": "B-05",
+      "inventory_number": "INV-3001",
+      "is_available": true,
+      "condition": "Хорошее",
+      "history": []
+    }
+  ],
+  "readers": [
+    {
+      "type": "Reader",
+      "entity_id": "R-01",
+      "name": "Алексей Смирнов",
+      "email": "alex@mail.ru",
+      "active_loan_ids": [],
+      "history": [
+        "Выдача LOAN-0001: экземпляр C-01 («Мастер и Маргарита») выдан читателю Алексей Смирнов до 2026-12-15",
+        "Возврат LOAN-0001: экземпляр C-01 («Мастер и Маргарита») возвращён читателем Алексей Смирнов. Просрочка: 3 дн., штраф: 300.00 тенге"
+      ]
+    },
+    {
+      "type": "Reader",
+      "entity_id": "R-02",
+      "name": "Мария Иванова",
+      "email": "maria@mail.ru",
+      "active_loan_ids": [
+        "LOAN-0002"
+      ],
+      "history": [
+        "Выдача LOAN-0002: экземпляр C-03 («1984») выдан читателю Мария Иванова до 2026-12-22",
+        "Продление LOAN-0002: срок сдвинут с 2026-12-22 на 2026-12-29 (+7 дн.)"
+      ]
+    }
+  ],
+  "loans": [
+    {
+      "type": "Loan",
+      "entity_id": "LOAN-0001",
+      "reader_id": "R-01",
+      "copy_id": "C-01",
+      "book_id": "B-01",
+      "issued_at": "2026-12-01T10:00:00",
+      "due_date": "2026-12-15",
+      "returned_at": "2026-12-18T10:00:00",
+      "extensions_count": 0,
+      "accrued_fine": "300.00",
+      "returned": true,
+      "history": [
+        "Выдача LOAN-0001: экземпляр C-01 («Мастер и Маргарита») выдан читателю Алексей Смирнов до 2026-12-15",
+        "Начисление просрочки LOAN-0001: 3 дн., текущий штраф 300.00 тенге",
+        "Возврат LOAN-0001: экземпляр C-01 («Мастер и Маргарита») возвращён читателем Алексей Смирнов. Просрочка: 3 дн., штраф: 300.00 тенге"
+      ]
+    },
+    {
+      "type": "Loan",
+      "entity_id": "LOAN-0002",
+      "reader_id": "R-02",
+      "copy_id": "C-03",
+      "book_id": "B-03",
+      "issued_at": "2026-12-01T10:00:00",
+      "due_date": "2026-12-29",
+      "returned_at": null,
+      "extensions_count": 1,
+      "accrued_fine": "0.00",
+      "returned": false,
+      "history": [
+        "Выдача LOAN-0002: экземпляр C-03 («1984») выдан читателю Мария Иванова до 2026-12-22",
+        "Продление LOAN-0002: срок сдвинут с 2026-12-22 на 2026-12-29 (+7 дн.)"
+      ]
+    }
+  ],
+  "operation_logs": [
+    {
+      "operation_id": "OP-0001",
+      "timestamp": "2026-12-01T10:00:00",
+      "action_type": "ISSUE_COPY",
+      "affected_entities": [
+        "loan:LOAN-0001",
+        "copy:C-01",
+        "reader:R-01"
+      ],
+      "details": "Выдача LOAN-0001: экземпляр C-01 («Мастер и Маргарита») выдан читателю Алексей Смирнов до 2026-12-15"
+    },
+    {
+      "operation_id": "OP-0002",
+      "timestamp": "2026-12-01T10:00:00",
+      "action_type": "ISSUE_COPY",
+      "affected_entities": [
+        "loan:LOAN-0002",
+        "copy:C-03",
+        "reader:R-02"
+      ],
+      "details": "Выдача LOAN-0002: экземпляр C-03 («1984») выдан читателю Мария Иванова до 2026-12-22"
+    },
+    {
+      "operation_id": "OP-0003",
+      "timestamp": "2026-12-07T07:01:04.517942",
+      "action_type": "EXTEND_LOAN",
+      "affected_entities": [
+        "loan:LOAN-0002",
+        "copy:C-03",
+        "reader:R-02"
+      ],
+      "details": "Продление LOAN-0002: срок сдвинут с 2026-12-22 на 2026-12-29 (+7 дн.)"
+    },
+    {
+      "operation_id": "OP-0004",
+      "timestamp": "2026-12-07T07:01:04.517942",
+      "action_type": "ACCRUE_OVERDUE",
+      "affected_entities": [
+        "loan:LOAN-0001",
+        "reader:R-01"
+      ],
+      "details": "Начисление просрочки LOAN-0001: 3 дн., текущий штраф 300.00 тенге"
+    },
+    {
+      "operation_id": "OP-0005",
+      "timestamp": "2026-12-18T10:00:00",
+      "action_type": "RETURN_COPY",
+      "affected_entities": [
+        "loan:LOAN-0001",
+        "copy:C-01",
+        "reader:R-01"
+      ],
+      "details": "Возврат LOAN-0001: экземпляр C-01 («Мастер и Маргарита») возвращён читателем Алексей Смирнов. Просрочка: 3 дн., штраф: 300.00 тенге"
+    }
+  ]
+}
