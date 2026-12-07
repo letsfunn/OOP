@@ -97,7 +97,7 @@ oop/
 ### 2. Клонирование репозитория и установка зависимостей
 
 ```bash
-git clone <URL_ВАШЕГО_РЕПОЗИТОРИЯ>
+git clone https://github.com/letsfunn/OOP.git
 cd oop
 python -m venv .venv
 ```
